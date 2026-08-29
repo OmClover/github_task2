@@ -1,0 +1,1 @@
+print("This is the practice hence little print code only")
